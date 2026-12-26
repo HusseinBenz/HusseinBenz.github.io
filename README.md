@@ -14,5 +14,6 @@ Links out to:
 - [Fiqh al-Ṣalāt](https://husseinbenz.github.io/fiqh-al-salat/)
 - [The Islamic Index](https://husseinbenz.github.io/The-Islamic-Index/)
 - [Tarteel](https://husseinbenz.github.io/tarteel/)
+- [Mughalatat](https://husseinbenz.github.io/mughalatat/)
 
 The old address https://husseinbenz.github.io/islamic-projects/ redirects here.

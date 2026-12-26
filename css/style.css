@@ -98,6 +98,15 @@
 .tjw-dot { width: 9px; height: 9px; flex: none; border-radius: 50%; background: currentColor; }
 .bento.is-filtered .card__tajweed { display: none; }
 
+/* Mughalatat preview: an argument with its flaw marked and a margin note */
+.card__argument { --flaw: #B3261E; flex: 0 1 520px; align-self: center; display: flex; flex-direction: column; gap: 14px; padding: 20px 22px; border-radius: 20px; background: var(--bg); border: 1px solid var(--line); }
+[data-theme="dark"] .card__argument, .sk-night .card__argument { --flaw: #FF8F84; }
+.arg-text { margin: 0; font-family: var(--font-ar-ui); font-size: 17px; line-height: 2.1; letter-spacing: 0; color: var(--text); }
+.arg-text mark { background: none; color: inherit; text-decoration: underline 2px var(--flaw); text-underline-offset: 8px; }
+.arg-note { margin: 0; padding-top: 12px; border-top: 1px dashed var(--line); font-size: 14px; line-height: 1.7; color: var(--text-2); }
+.arg-note strong { color: var(--flaw); }
+.bento.is-filtered .card__argument { display: none; }
+
 .card__preview { width: 330px; flex: none; display: flex; flex-direction: column; gap: 10px; padding: 18px; border-radius: 20px; background: var(--bg); border: 1px solid var(--line); }
 .mini-search { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px; border-radius: 999px; background: var(--surface); border: 1px solid var(--primary); box-shadow: 0 0 0 4px var(--primary-soft); font-size: 14.5px; font-weight: 500; }
 .mini-search svg { color: var(--text-3); }
@@ -147,7 +156,7 @@
 /* ---------- Responsive ---------- */
 @media (max-width: 1080px) {
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .card__preview, .card__timeline, .card__tajweed { display: none; }
+  .card__preview, .card__timeline, .card__tajweed, .card__argument { display: none; }
   .card--wide-lg { grid-column: auto; }
   .moon-chip { inset-inline-end: auto; inset-inline-start: calc(100% - 440px - var(--gutter) - 48px); }
 }
