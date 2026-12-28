@@ -15,5 +15,6 @@ Links out to:
 - [The Islamic Index](https://husseinbenz.github.io/The-Islamic-Index/)
 - [Tarteel](https://husseinbenz.github.io/tarteel/)
 - [Mughalatat](https://husseinbenz.github.io/mughalatat/)
+- [The Table Test](https://husseinbenz.github.io/the-table-test/)
 
 The old address https://husseinbenz.github.io/islamic-projects/ redirects here.

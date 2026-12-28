@@ -107,6 +107,15 @@
 .arg-note strong { color: var(--flaw); }
 .bento.is-filtered .card__argument { display: none; }
 
+/* The Table Test preview: a table whose legs are lines of evidence, one of them short */
+.card__table { flex: 0 1 520px; align-self: center; display: flex; flex-direction: column; padding: 24px 22px 20px; border-radius: 20px; background: var(--bg); border: 1px solid var(--line); }
+.tt-top { padding: 10px; border-radius: 8px; background: var(--tabletest); color: var(--on-accent); text-align: center; font-size: 14.5px; font-weight: 700; }
+.tt-legs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding: 0 12px; height: 104px; border-bottom: 2px solid var(--line-2); }
+.tt-legs > span { display: grid; place-items: center; height: 100%; padding: 4px; border-radius: 0 0 6px 6px; background: var(--tabletest-soft); color: var(--tabletest); text-align: center; font-size: 13px; font-weight: 700; line-height: 1.4; }
+.tt-legs > .tt-short { height: 72%; }
+.tt-note { margin: 14px 0 0; text-align: center; font-size: 14px; line-height: 1.6; color: var(--text-2); }
+.bento.is-filtered .card__table { display: none; }
+
 .card__preview { width: 330px; flex: none; display: flex; flex-direction: column; gap: 10px; padding: 18px; border-radius: 20px; background: var(--bg); border: 1px solid var(--line); }
 .mini-search { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px; border-radius: 999px; background: var(--surface); border: 1px solid var(--primary); box-shadow: 0 0 0 4px var(--primary-soft); font-size: 14.5px; font-weight: 500; }
 .mini-search svg { color: var(--text-3); }
@@ -156,7 +165,7 @@
 /* ---------- Responsive ---------- */
 @media (max-width: 1080px) {
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .card__preview, .card__timeline, .card__tajweed, .card__argument { display: none; }
+  .card__preview, .card__timeline, .card__tajweed, .card__argument, .card__table { display: none; }
   .card--wide-lg { grid-column: auto; }
   .moon-chip { inset-inline-end: auto; inset-inline-start: calc(100% - 440px - var(--gutter) - 48px); }
 }
